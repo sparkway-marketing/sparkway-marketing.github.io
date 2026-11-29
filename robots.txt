@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sparkway-marketing.github.io/sitemap.xml
